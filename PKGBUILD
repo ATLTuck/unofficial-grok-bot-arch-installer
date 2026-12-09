@@ -7,8 +7,8 @@
 # Deb URL: https://downloads.cursor.com/grokbot/stable/<commit>/linux/x64/grok-bot_<version>_amd64.deb
 
 pkgname=grok-bot-bin
-pkgver=1.9.0
-_commit=fd3906fbeb1f383346b9c167b2b22d40422251d0
+pkgver=1.10.0
+_commit=35a0afd23683a14e237975c9d255c531d79ef423
 pkgrel=1
 pkgdesc="Grok Bot desktop agent (unofficial Arch package of the official Linux .deb)"
 arch=('x86_64')
@@ -31,7 +31,7 @@ conflicts=('grok-bot')
 source=("https://downloads.cursor.com/grokbot/stable/${_commit}/linux/x64/grok-bot_${pkgver}_amd64.deb")
 noextract=("grok-bot_${pkgver}_amd64.deb")
 options=('!debug' '!strip')
-sha256sums=('2bfd728e4c40b85e7fcc214a29063266cf944e20efbb950bcac75e7875bc9224')
+sha256sums=('9d6f651251b3e289679d896e6f73203a6718ba38251d16129312fa280fa7a6ab')
 
 package() {
   bsdtar -xOf "${srcdir}/grok-bot_${pkgver}_amd64.deb" data.tar.xz \
